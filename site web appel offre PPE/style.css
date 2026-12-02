@@ -148,3 +148,10 @@ textarea {
     padding: 24px;
   }
 }
+
+.copyright {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin: 0;
+    padding: 20px 0;
+}
