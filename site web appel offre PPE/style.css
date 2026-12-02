@@ -1,41 +1,150 @@
-body {
-  margin: 0;
-  background: #14836e;
-  color: white;
-  font: 18px Arial, sans-serif;
+:root {
+  color-scheme: light;
+  --vert: #147d69;
+  --vert-fonce: #105e50;
+  --fond: #f3f8f6;
+  --texte: #20332f;
 }
 
-header, main {
-  max-width: 700px;
-  margin: auto;
-  padding: 24px;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 17px/1.6 Arial, sans-serif;
 }
 
 header {
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 24px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 18px 24px;
 }
 
-a { color: white; }
+header h2 {
+  margin: 0;
+  color: var(--vert);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+a {
+  color: var(--vert-fonce);
+}
+
+nav a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 24px 40px;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+}
+
+h2 {
+  line-height: 1.3;
+}
+
+.hero, .carte {
+  padding: 32px;
+  border: 1px solid #e0ebe7;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 8px 24px #173a3010;
+}
+
+.hero {
+  padding: clamp(32px, 7vw, 72px);
+}
+
+.espace {
+  margin-top: 24px;
+}
+
+.hero p {
+  max-width: 620px;
+  font-size: 1.1rem;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin: 28px 0;
+}
 
 .bouton {
   display: inline-block;
-  width: auto;
-  padding: 12px;
-  background: white;
-  color: #14836e;
+  margin-top: 12px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--vert);
+  color: white;
+  font: inherit;
+  font-weight: bold;
   text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background: var(--vert-fonce);
 }
 
 label {
   display: block;
   margin-top: 16px;
+  font-weight: bold;
 }
 
 input, textarea, button {
-  box-sizing: border-box;
   width: 100%;
-  padding: 10px;
   margin-top: 6px;
+  padding: 12px;
+  border: 1px solid #cbd9d4;
+  border-radius: 8px;
+  background: white;
+  color: var(--texte);
   font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+@media (max-width: 600px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  main {
+    margin-top: 16px;
+  }
+
+  .hero, .carte {
+    padding: 24px;
+  }
 }

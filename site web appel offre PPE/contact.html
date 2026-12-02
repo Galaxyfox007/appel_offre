@@ -9,17 +9,20 @@
 <body>
   <!-- bouton redirection -->
   <header>
-    <a href="index.html">Nexweb</a>
-    <a href="index.html">Accueil</a>
-    <a href="client et partenaire.html">Clients et partenaires</a>
-    <a href="prestation.html">Prestations</a>
+    <h2>Nexweb</h2>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="prestation.html">Prestations</a>
+      <a href="client et partenaire.html">Clients et partenaires</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
   </header>
 
   <main>
     <h1>Contactez-nous</h1>
     <p>Une idée, une question ou besoin d’un nouveau site ? Décrivez-nous votre projet.</p>
 <!-- formulaire pour envoyer un mail -->
-    <form action="mailto:giroux-lermet.baptiste@lycee-saintdenis.com,revirand.joan@lycee-saintdenis.com" method="post" enctype="text/plain">
+    <form class="carte" action="mailto:giroux-lermet.baptiste@lycee-saintdenis.com,revirand.joan@lycee-saintdenis.com" method="post" enctype="text/plain">
       <label for="prenom">Votre prénom</label>
       <input id="prenom" name="Prénom" type="text" autocomplete="given-name" required>
       
@@ -35,7 +38,7 @@
       <button type="submit" class="bouton">Préparer mon e-mail</button>
     </form>
 
-    <p><a class="bouton" href="index.html">← Retour à l’accueil</a></p>
+    <p><a class="bouton" href="index.html">Retour à l’accueil</a></p>
   </main>
 </body>
 </html>
