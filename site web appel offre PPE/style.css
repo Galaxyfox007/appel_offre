@@ -19,6 +19,7 @@ body {
 
 header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
@@ -53,7 +54,7 @@ nav a:hover {
 
 main {
   max-width: 1000px;
-  margin: 32px auto;
+  margin: clamp(16px, 3vw, 32px) auto;
   padding: 0 24px 40px;
 }
 
@@ -68,7 +69,7 @@ h2 {
 }
 
 .hero, .carte {
-  padding: 32px;
+  padding: clamp(24px, 4vw, 32px);
   border: 1px solid #e0ebe7;
   border-radius: 16px;
   background: white;
@@ -76,7 +77,7 @@ h2 {
 }
 
 .hero {
-  padding: clamp(32px, 7vw, 72px);
+  padding: clamp(24px, 7vw, 72px);
 }
 
 .espace {
@@ -134,24 +135,14 @@ textarea {
   resize: vertical;
 }
 
-@media (max-width: 600px) {
-  header {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  main {
-    margin-top: 16px;
-  }
-
-  .hero, .carte {
-    padding: 24px;
-  }
-}
-
 .copyright {
     color: rgb(0, 0, 0);
     text-align: center;
     margin: 0;
     padding: 20px 0;
+}
+
+.message {
+  width: 100%;
+  height: 50px;
 }
